@@ -1,4 +1,4 @@
-# Hi there, I'm Yao-Chang Chen (Joseph) 👋
+# Hi there, I'm Yao-Cheng Chen (Joseph) 👋
 
 ### 🚀 About Me
 * 🛠️ **Current Role:** Software Technology R&D Manager at USUN Technology, leading industrial robotics and AMR architecture migration (ROS Noetic ➡️ ROS 2 Jazzy).
